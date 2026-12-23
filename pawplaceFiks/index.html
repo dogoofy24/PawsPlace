@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>PawPlace</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body data-page="home">
+    <header>
+      <a class="logo" href="index.html">🐾 PawPlace</a>
+      <nav>
+        <a href="tentang.html">Tentang</a><a href="pets.html">Pets</a
+        ><a href="layanan.html">Layanan</a><a href="produk.html">Produk</a>
+      </nav>
+      <input id="cari" placeholder="Cari produk atau layanan" /><a
+        class="btn"
+        href="keranjang.html"
+        >🛒 Keranjang</a
+      >
+    </header>
+    <main id="app">
+      <section class="hero">
+        <div>
+          <div class="kicker">PRODUK DAN LAYANAN HEWAN PELIHARAAN</div>
+          <h1>
+            Belanja kebutuhan dan<br />booking perawatan, cukup<br />di satu website.
+          </h1>
+          <p>
+            Stok barang dan jadwal layanan terlihat langsung, jadi kamu tidak perlu pindah
+            platform atau chat satu per satu.
+          </p>
+          <br />
+          <a class="btn" href="produk.html">Belanja Produk</a>
+          <a class="btn o" href="layanan.html">Booking Layanan</a>
+        </div>
+        <img class="about hero-img" src="img/hero.jpg" alt="Anjing dan kucing" />
+      </section>
+      <div class="grid" style="--n: 3; margin-top: 30px">
+        <div class="card">
+          <b>Beli dan booking di satu tempat</b>
+          <p>Tidak diarahkan ke website atau WhatsApp lain.</p>
+        </div>
+        <div class="card">
+          <b>Stok dan jadwal terlihat langsung</b>
+          <p>Label stok di tiap produk, slot jam di tiap layanan.</p>
+        </div>
+        <div class="card">
+          <b>Produk dan layanan dipisah jelas</b>
+          <p>Dua pintu masuk berbeda, tidak tercampur di satu katalog.</p>
+        </div>
+      </div>
+      <div class="row">
+        <h2>Produk pilihan</h2>
+        <a href="produk.html">
+          <b>Lihat semua produk</b>
+        </a>
+      </div>
+      <div class="grid">
+        <article class="card prod">
+          <img class="" src="img/excel.jpg" alt="Makanan Kucing Dewasa" />
+          <div>
+            <small>Kucing</small>
+            <h3>Makanan Kucing Dewasa</h3>
+            <h3>Rp45.000</h3>
+            <span class="tag">Stok: 24</span>
+            <button class="btn full" data-add="excel">Tambah ke keranjang</button>
+          </div>
+        </article>
+        <article class="card prod">
+          <img class="" src="img/bone.jpg" alt="Tulang Mainan Karet" />
+          <div>
+            <small>Anjing</small>
+            <h3>Tulang Mainan Karet</h3>
+            <h3>Rp25.000</h3>
+            <span class="tag low">Stok tinggal 3</span>
+            <button class="btn full" data-add="bone">Tambah ke keranjang</button>
+          </div>
+        </article>
+        <article class="card prod">
+          <img class="" src="img/cage.jpg" alt="Kandang Kelinci Sedang" />
+          <div>
+            <small>Kelinci</small>
+            <h3>Kandang Kelinci Sedang</h3>
+            <h3>Rp250.000</h3>
+            <span class="tag">Stok: 8</span>
+            <button class="btn full" data-add="cage">Tambah ke keranjang</button>
+          </div>
+        </article>
+        <article class="card prod">
+          <img class="" src="img/bird.jpg" alt="Pakan Burung Kenari" />
+          <div>
+            <small>Burung</small>
+            <h3>Pakan Burung Kenari</h3>
+            <h3>Rp20.000</h3>
+            <span class="tag no">Stok habis</span>
+            <button class="btn full" data-add="bird" disabled>Stok habis</button>
+          </div>
+        </article>
+      </div>
+      <div class="row">
+        <h2>Layanan perawatan</h2>
+        <a href="layanan.html">
+          <b>Lihat jadwal dan booking</b>
+        </a>
+      </div>
+      <div class="grid">
+        <div class="card">
+          <h3>Grooming</h3>
+          <p style="min-height: 40px">Mandi, potong kuku, dan perawatan bulu.</p>
+          <b>Mulai Rp75.000</b>
+          <p>
+            <small>Slot hari ini: 10.00 · 13.00 · 15.30</small>
+          </p>
+          <a class="btn s full" href="layanan.html" data-svc="0">Booking</a>
+        </div>
+        <div class="card">
+          <h3>Playground</h3>
+          <p style="min-height: 40px">Area bermain dengan pengawasan staf.</p>
+          <b>Mulai Rp35.000</b>
+          <p>
+            <small>Slot hari ini: 09.00 · 11.00 · 14.00</small>
+          </p>
+          <a class="btn s full" href="layanan.html" data-svc="1">Booking</a>
+        </div>
+        <div class="card">
+          <h3>Pet Hotel</h3>
+          <p style="min-height: 40px">Penitipan menginap di ruang bersih dan nyaman.</p>
+          <b>Mulai Rp100.000 / malam</b>
+          <p>
+            <small>Slot hari ini: Cek tanggal tersedia</small>
+          </p>
+          <a class="btn s full" href="layanan.html" data-svc="2">Booking</a>
+        </div>
+        <div class="card">
+          <h3>Daycare</h3>
+          <p style="min-height: 40px">Penitipan harian saat kamu bekerja.</p>
+          <b>Mulai Rp80.000 / hari</b>
+          <p>
+            <small>Slot hari ini: 08.00</small>
+          </p>
+          <a class="btn s full" href="layanan.html" data-svc="3">Booking</a>
+        </div>
+      </div>
+    </main>
+    <footer>
+      <span>PawPlace.</span
+      ><span
+        >Jl. Melati Raya No. 12, Yogyakarta · Setiap hari 09.00–20.00 WIB ·
+        0812-3456-7890</span
+      >
+    </footer>
+    <dialog id="dlg"></dialog>
+    <script src="script.js"></script>
+  </body>
+</html>

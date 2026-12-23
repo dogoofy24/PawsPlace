@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>PawPlace</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body data-page="tentang">
+    <header>
+      <a class="logo" href="index.html">🐾 PawPlace</a>
+      <nav>
+        <a class="on" href="tentang.html">Tentang</a><a href="pets.html">Pets</a
+        ><a href="layanan.html">Layanan</a><a href="produk.html">Produk</a>
+      </nav>
+      <input id="cari" placeholder="Cari produk atau layanan" /><a
+        class="btn"
+        href="keranjang.html"
+        >🛒 Keranjang</a
+      >
+    </header>
+    <main id="app">
+      <section class="hero">
+        <div>
+          <h1>Tentang kami</h1>
+          <br />
+          <p>
+            PawPlace menyediakan kebutuhan hewan peliharaan, mulai dari pakan dan
+            perlengkapan hingga layanan perawatan.
+          </p>
+          <br />
+          <p>
+            Cek stok produk dan jadwal perawatan, lalu belanja atau pesan layanan langsung
+            di satu tempat.
+          </p>
+        </div>
+        <img class="about" src="img/about.jpg" alt="Anjing dan kucing" />
+      </section>
+      <h2>Yang kami sediakan</h2>
+      <div class="grid" style="--n: 2">
+        <div class="card">
+          <h3>Produk</h3>
+          <p>
+            Makanan, vitamin, kandang, mainan, dan perlengkapan lain, lengkap dengan harga
+            dan stok.
+          </p>
+          <br />
+          <a class="btn" href="produk.html">Lihat produk</a>
+        </div>
+        <div class="card">
+          <h3>Layanan</h3>
+          <p>
+            Grooming, playground, pet hotel, dan daycare, dengan jadwal yang bisa langsung
+            dipesan.
+          </p>
+          <br />
+          <a class="btn o" href="layanan.html">Lihat layanan</a>
+        </div>
+      </div>
+      <div class="card visit">
+        <h2 style="margin-top: 0">Kunjungi kami</h2>
+        <div class="grid" style="--n: 3">
+          <div>
+            <b>ALAMAT</b>
+            <p>Jl. Melati Raya No. 12, Yogyakarta</p>
+          </div>
+          <div>
+            <b>JAM BUKA</b>
+            <p>Setiap hari 09.00–20.00 WIB</p>
+          </div>
+          <div>
+            <b>KONTAK</b>
+            <p>0812-3456-7890<br />halo@pawplace.example</p>
+          </div>
+        </div>
+      </div>
+    </main>
+    <footer>
+      <span>PawPlace.</span
+      ><span
+        >Jl. Melati Raya No. 12, Yogyakarta · Setiap hari 09.00–20.00 WIB ·
+        0812-3456-7890</span
+      >
+    </footer>
+    <dialog id="dlg"></dialog>
+    <script src="script.js"></script>
+  </body>
+</html>

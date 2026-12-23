@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>PawPlace</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body data-page="pets">
+    <header>
+      <a class="logo" href="index.html">🐾 PawPlace</a>
+      <nav>
+        <a href="tentang.html">Tentang</a><a class="on" href="pets.html">Pets</a
+        ><a href="layanan.html">Layanan</a><a href="produk.html">Produk</a>
+      </nav>
+      <input id="cari" placeholder="Cari produk atau layanan" /><a
+        class="btn"
+        href="keranjang.html"
+        >🛒 Keranjang</a
+      >
+    </header>
+    <main id="app">
+      <div class="band">
+        <h1>Pets</h1>
+        <p>
+          Pilih jenis hewan peliharaanmu untuk melihat produk dan layanan yang sesuai.
+        </p>
+      </div>
+      <div class="grid" style="--n: 3">
+        <div class="card">
+          <span class="tag">🐾</span>
+          <h3>Anjing</h3>
+          <p style="min-height: 42px">
+            Makanan, tulang mainan, tali tuntun, dan layanan grooming serta playground.
+          </p>
+          <br />
+          <a class="btn" href="produk.html" data-pet="Anjing">Lihat produk</a>
+          <a class="btn o" href="layanan.html">Lihat layanan</a>
+        </div>
+        <div class="card">
+          <span class="tag">🐾</span>
+          <h3>Kucing</h3>
+          <p style="min-height: 42px">
+            Makanan, pasir kucing, mainan, dan layanan grooming serta penitipan.
+          </p>
+          <br />
+          <a class="btn" href="produk.html" data-pet="Kucing">Lihat produk</a>
+          <a class="btn o" href="layanan.html">Lihat layanan</a>
+        </div>
+        <div class="card">
+          <span class="tag">🐾</span>
+          <h3>Kelinci</h3>
+          <p style="min-height: 42px">
+            Pakan, kandang, dan perlengkapan harian untuk kelinci.
+          </p>
+          <br />
+          <a class="btn" href="produk.html" data-pet="Kelinci">Lihat produk</a>
+          <a class="btn o" href="layanan.html">Lihat layanan</a>
+        </div>
+        <div class="card">
+          <span class="tag">🐾</span>
+          <h3>Burung</h3>
+          <p style="min-height: 42px">
+            Pakan, sangkar, dan perlengkapan perawatan burung.
+          </p>
+          <br />
+          <a class="btn" href="produk.html" data-pet="Burung">Lihat produk</a>
+          <a class="btn o" href="layanan.html">Lihat layanan</a>
+        </div>
+        <div class="card">
+          <span class="tag">🐾</span>
+          <h3>Hewan lainnya</h3>
+          <p style="min-height: 42px">Kebutuhan untuk reptil dan hewan kecil lainnya.</p>
+          <br />
+          <a class="btn" href="produk.html" data-pet="Hewan lainnya">Lihat produk</a>
+          <a class="btn o" href="layanan.html">Lihat layanan</a>
+        </div>
+      </div>
+    </main>
+    <footer>
+      <span>PawPlace.</span
+      ><span
+        >Jl. Melati Raya No. 12, Yogyakarta · Setiap hari 09.00–20.00 WIB ·
+        0812-3456-7890</span
+      >
+    </footer>
+    <dialog id="dlg"></dialog>
+    <script src="script.js"></script>
+  </body>
+</html>
